@@ -3,7 +3,7 @@
 Welcome to my academic portfolio for [Course Name]!
 
 ## About Me
-- Name: [Your Name]
+- Name: Ijeoma Oladipo
 - Major: [Your Major]
 - Year: [Your Academic Year]
 - Favorite Programming Language: [Your Choice]
