@@ -9,10 +9,10 @@ Welcome to my academic portfolio for Essential Tooling for Programmers!
 - Favorite Programming Language: Java
 
 ## Course Goals
-- [ ] Learn version control with Git and GitHub
-- [ ] Complete all lab assignments
-- [ ] Build a professional portfolio
-- [ ] Collaborate on group projects
+- [Y] Learn version control with Git and GitHub
+- [Y] Complete all lab assignments
+- [Y] Build a professional portfolio
+- [Y] Collaborate on group projects
 
 ## Projects
 *This section will be updated as I complete assignments*
